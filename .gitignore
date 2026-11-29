@@ -1,0 +1,17 @@
+.venv/
+.env
+__pycache__/
+data/*.pdf
+
+# Node dependencies
+node_modules/
+
+# Frontend build files
+.next/
+dist/
+
+# Python environments
+venv/
+
+# Mac system files
+.DS_Store
